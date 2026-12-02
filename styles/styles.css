@@ -1,7 +1,31 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
 
-* {
-    border: 0;
+*{
+    margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+header {
+    background-color: #303030;
+    padding: 0px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+}
+.Logo {
+    width: 80px;
+    height: 50px
+}
+.Lupa {
+    width: 20px;
+    height: 20px;
+}
+h1 {
+    font-family: "Oswald", sans-serif;
+    font-size: 50px;
+}
+.container1{
+    background-image: url(../assets/images/background.png);
+    width: 100vw;
 }
