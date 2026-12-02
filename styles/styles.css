@@ -12,20 +12,51 @@ header {
     justify-content: space-between;
     align-items: center;
     height: 60px;
+    padding: 0 30px;
 }
 .Logo {
-    width: 80px;
     height: 50px
 }
 .Lupa {
     width: 20px;
     height: 20px;
 }
-h1 {
-    font-family: "Oswald", sans-serif;
-    font-size: 50px;
-}
 .container1{
     background-image: url(../assets/images/background.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat ;
     width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: end;
+}
+.texto{
+    width: 600px;
+    height: 600px;
+    padding: 50px 60px;
+    color: white;
+    margin: 20px;
+}
+.texto1{
+    font-family: "Montserrat" sans-serif;
+    font-size: 20px;
+    margin: 20px;
+}
+.title1{
+    margin: 20px 0 20px 0;
+    font-family: "Oswald", sans-serif;
+    font-size: 170px;
+    text-align: center;
+    font-weight: 500;
+}
+.boton1{
+    font-family: "Oswald" , sans-serif;
+    font-size: 20px;
+    background-color:#ff6309;
+    color: white;
+    display: inline-block;
+    padding: 10px 40px;
+    border: none;
+
 }
