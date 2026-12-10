@@ -67,24 +67,24 @@ header {
     flex-direction: column;
     text-align: center;
 }
-.cards-container{
-    height: 70vh;
-    background-color: #ff6309;
-}
 h2{
     font-family: 'Oswald';
     font-size: 40px;
     margin: 20px;
 }
 p{
-    max-width: 600px;
+    max-width: 650px;
     margin: 0 auto;
+    font-family: 'Montserrat';
+    font-size: 20px;
 }
 .cards-container{
+    height: 70vh;
     background-color: #ff6309;
     display: flex;
     justify-content: center;
     gap: 30px;
+    margin-top: 40px;
 }
 .tour{
     width: 100%;
@@ -105,4 +105,44 @@ h3{
     font-family: 'Oswald';
     font-size: 25px;
     margin-bottom: 10px;
+}
+.pricing{
+    background-color:#303030;
+    padding: 60px 30px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.pricing-container{
+    padding: 100px;
+    display: flex;
+    gap: 30px;
+}
+.pricing-card{
+    background-color: #ff6309;
+    height: 550px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border-radius: 6px;
+}
+.titulop{
+    margin: 15px 0;
+    font-size: 40px;
+}
+.medalla{
+    height: 150px;
+}
+.boton3{
+    background-color: #303030;
+    color: white;
+    width: 300px;
+    height: 55px;
+    font-size: 30px;
+    border: none;
+    margin: 20px 0;
+    border-radius: 3px;
 }
