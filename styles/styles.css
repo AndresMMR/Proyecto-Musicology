@@ -41,7 +41,7 @@ header {
 .texto1{
     font-family: "Montserrat" sans-serif;
     font-size: 20px;
-    margin: 20px;
+    margin: 20px 20px 20px 0;
 }
 .title1{
     margin: 20px 0 20px 0;
@@ -73,10 +73,11 @@ h2{
     margin: 20px;
 }
 p{
-    max-width: 650px;
+    max-width: 690px;
     margin: 0 auto;
     font-family: 'Montserrat';
     font-size: 20px;
+    line-height: 1.5;
 }
 .cards-container{
     height: 70vh;
@@ -132,6 +133,7 @@ h3{
 .titulop{
     margin: 15px 0;
     font-size: 40px;
+    font-weight: 500;
 }
 .medalla{
     height: 150px;
@@ -144,5 +146,22 @@ h3{
     font-size: 30px;
     border: none;
     margin: 20px 0;
+    font-family: 'Oswald';
     border-radius: 3px;
+}
+.boton1:hover{
+    opacity: 0.80;
+    cursor: pointer;
+}
+.boton3:hover{
+    cursor: pointer;
+    opacity: 0.80;
+}
+footer{
+    font-family: 'Montserrat';
+    height: 60px;
+    padding: 20px 20px;
+    text-align: center;
+    background-color: #ff6309;
+    color: white;
 }
